@@ -11,3 +11,4 @@ The LibreSchemas project is a collection of Free and Open Source Software (FOSS)
 This installs all the packages listed in the `package.json` file into `node_modules` (We are using Node.JS).  All these packages come from [NPM](https://www.npmjs.com).
 7. Start a local dev server for the app with: `npm run dev`.  This will load the web server and it's location should be listed in the command window.  This is usually `https://localhost:3000`. If you open your browser at this location you should see the same as the instance of this running on https://api.libreschemas.org.
 8. GraphQL is located at https://localhost:3000/api/graphql like it is live here: https://api.libreschemas.org/api/graphql.  Locally you can run test queries through https://studio.apollographql.com.
+9. A further few example GraphQL queries can be found in `db/schema.js` in the comments at the bottom of the file.
