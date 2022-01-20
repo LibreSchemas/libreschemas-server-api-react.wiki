@@ -24,3 +24,6 @@ This installs all the packages listed in the `package.json` file into `node_modu
 You will sometimes have to debug your app to find out why is it not working.  The [React Documentation](https://reactjs.org/docs/getting-started.html), [Next.JS Documentation](https://nextjs.org/docs/getting-started), [ApolloGraphQL](https://www.apollographql.com/docs/) and [GraphQL Documentation](https://graphql.org/learn/) are helpful in learning and fixing issues. The [MongoDB Documentation](https://docs.mongodb.com/) and [Mongoose Documentation](https://mongoosejs.com/) will be relevant for database setup and design.
 
 Googling error messages can also show posts from helpful sites like [Stackoverflow](https://stackoverflow.com/) where others encounter similar problems to you. It can sometimes be trial and error but this is how you grow confidence and build experience. Taking regular breaks can be beneficial as well.
+
+## Volunteers needed
+LibreSchemas is maintained by volunteers and requires more volunteers to maintain this repository.  If you are interested in learning the skills above or are already proficient then please read [Contributing](https://www.libreschemas.org/contributing) and [Contact Us](https://www.libreschemas.org/contact-us) to get involved.
